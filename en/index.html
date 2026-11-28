@@ -24,6 +24,8 @@
   <defs>
     <symbol id="i-dl" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12M7 10l5 5 5-5M5 21h14"/></symbol>
     <symbol id="i-android" viewBox="0 0 24 24" fill="currentColor"><path d="M17.6 9.48l1.84-3.18a.38.38 0 0 0-.66-.38l-1.86 3.22A11.4 11.4 0 0 0 12 8.1c-1.77 0-3.43.38-4.92 1.04L5.22 5.92a.38.38 0 0 0-.66.38L6.4 9.48A10.8 10.8 0 0 0 1 18h22a10.8 10.8 0 0 0-5.4-8.52zM7 15.25a1.25 1.25 0 1 1 0-2.5 1.25 1.25 0 0 1 0 2.5zm10 0a1.25 1.25 0 1 1 0-2.5 1.25 1.25 0 0 1 0 2.5z"/></symbol>
+    <symbol id="i-store" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 8h14l-1 12H6z"/><path d="M9 8V6a3 3 0 0 1 6 0v2"/></symbol>
+    <symbol id="i-search" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></symbol>
     <symbol id="i-win" viewBox="0 0 24 24" fill="currentColor"><path d="M3 5.5l7.5-1v7H3zM11.5 4.3L21 3v8.5h-9.5zM3 12.5h7.5v7L3 18.5zM11.5 12.5H21V21l-9.5-1.3z"/></symbol>
     <symbol id="i-play" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="3"/><path d="M10 9l5 3-5 3z"/></symbol>
     <symbol id="i-shield" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l7 3v5c0 5-3 8-7 10-4-2-7-5-7-10V6z"/><path d="M9 12l2 2 4-4"/></symbol>
@@ -85,6 +87,7 @@
       <div class="platforms">
         <a class="plat primary" href="../download/Hisn.apk"><svg><use href="#i-android"/></svg><span>Android <small>APK · <span data-hisn="size">11</span> MB</small></span></a>
         <div class="cta-win" data-hisn="win">
+          <a class="plat primary" href="https://apps.microsoft.com/detail/9n3l1r9qh525"><svg><use href="#i-store"/></svg><span>Windows <small>Microsoft Store</small></span></a>
           <a class="plat" href="https://github.com/egytop/H-releases/releases/latest/download/Hisn-Setup.exe"><svg><use href="#i-win"/></svg><span>Windows <small>EXE · <span data-hisn="win-size">199</span> MB</small></span></a>
         </div>
         <a class="plat" href="#extensions"><svg><use href="#i-puzzle"/></svg><span>Extension store</span></a>
@@ -303,6 +306,8 @@
         <article class="card rv"><div class="ico"><svg><use href="#i-pen"/></svg></div><span class="tag">New</span><h3>Highlight and note any page</h3><p>Select words on any site to highlight them or add a note; they come back when you return, even if the page changed. All your notes on one page with search and export, encrypted on your PC.</p></article>
         <article class="card rv"><div class="ico"><svg><use href="#i-down"/></svg></div><span class="tag">New</span><h3>Torrents with a booby-trap check</h3><p>Click a magnet link and Hisn downloads it, but first it checks the files: a film hiding a program, a fake “codec”, a disguised name like film.mp4.exe… and unticks anything suspicious. Watch the video while it downloads.</p></article>
         <article class="card rv"><div class="ico"><svg><use href="#i-dl"/></svg></div><span class="tag">New</span><h3>Downloads that renew their own links</h3><p>If a download link expires half-way, Hisn gets a fresh one from the page and carries on. Download every file on a page at once, reorder the queue, and verify a file against its published hash.</p></article>
+        <article class="card rv"><div class="ico"><svg><use href="#i-search"/></svg></div><span class="tag">New</span><h3>Chrome-style settings, with search</h3><p>Settings are split into sections on the side, with a search box: type “password” or “download” and the setting is right there.</p></article>
+        <article class="card rv"><div class="ico"><svg><use href="#i-lock"/></svg></div><span class="tag">New</span><h3>App lock with a password</h3><p>One password covers every Hisn window: asked at start-up, when Windows locks, after the PC has been idle, or with Ctrl+Shift+L. It never locks while you are watching a video or listening to sound.</p></article>
         <article class="card rv"><div class="ico"><svg><use href="#i-moon"/></svg></div><span class="tag">New</span><h3>Quran Radio</h3><p>Cairo’s Quran Radio live inside Hisn: it keeps playing as you move between tabs, quiets itself when a video plays, and has a sleep timer.</p></article>
         <article class="card rv"><div class="ico"><svg><use href="#i-timer"/></svg></div><h3>A calendar with Hijri dates</h3><p>Month, week, day and schedule views, and events typed in plain words: “dentist Thursday 7pm”. Hijri dates, occasions and prayer times on the day, reminders before each event, and Google Calendar subscriptions.</p></article>
         <article class="card rv"><div class="ico"><svg><use href="#i-play"/></svg></div><h3>Protected streaming</h3><p>An engine with Widevine for sites that need it. Netflix and services that insist on a certified browser get a button that opens them in Edge.</p></article>
@@ -365,7 +370,7 @@
         <li><h3>Allow the install</h3><p>Open the file. If Android asks to allow installs from your browser or file manager, allow it once.</p></li>
         <li><h3>Open Hisn</h3><p>Tap “Install”, then “Open”. You can make it your default browser in Settings.</p></li>
       </ol>
-      <p class="sub" style="margin-top:16px"><b>On Windows:</b> download Hisn-Setup.exe and run it. If Windows says “Windows protected your PC”, click “More info”, then “Run anyway” (the installer isn't digitally signed yet). After that it updates itself.</p>
+      <p class="sub" style="margin-top:16px"><b>On Windows:</b> the easiest way is <a href="https://apps.microsoft.com/detail/9n3l1r9qh525">Microsoft Store</a>: click “Get” and the Store installs and updates it, with no warning screen. Prefer the direct installer? Download Hisn-Setup.exe and run it. If Windows says “Windows protected your PC”, click “More info”, then “Run anyway” (the installer isn't digitally signed yet). After that it updates itself.</p>
       <div class="card dark dl rv" style="margin-top:20px">
         <dl>
           <dt>Version</dt><dd data-hisn="version">1.21.2 (457585)</dd>
@@ -376,6 +381,7 @@
           <dt>Windows SHA-256</dt><dd><code data-hisn="win-sha">—</code></dd>
         </dl>
         <a class="btn" href="../download/Hisn.apk"><svg><use href="#i-dl"/></svg>Download APK</a>
+        <a class="btn" href="https://apps.microsoft.com/detail/9n3l1r9qh525"><svg><use href="#i-store"/></svg>Windows: Microsoft Store</a>
       </div>
     </div>
   </section>
@@ -403,7 +409,8 @@
     <p>Browse, watch and download, shut out ads and trackers, and add the extensions you like.</p>
     <div class="row">
       <a href="../download/Hisn.apk"><svg><use href="#i-android"/></svg>Android</a>
-      <a href="https://github.com/egytop/H-releases/releases/latest/download/Hisn-Setup.exe"><svg><use href="#i-win"/></svg>Windows</a>
+      <a href="https://apps.microsoft.com/detail/9n3l1r9qh525"><svg><use href="#i-store"/></svg>Windows · Store</a>
+      <a href="https://github.com/egytop/H-releases/releases/latest/download/Hisn-Setup.exe"><svg><use href="#i-win"/></svg>Windows · EXE</a>
     </div>
   </div>
   <svg class="wave" viewBox="0 0 1440 40" preserveAspectRatio="none" aria-hidden="true"><path fill="currentColor" d="M0 40V22c120-14 240-14 360 0s240 14 360 0 240-14 360 0 240 14 360 0v18z"/></svg>
@@ -418,7 +425,7 @@
     </div>
     <div class="cols">
       <div><h4>Features</h4><a href="#video">Video and downloads</a><a href="#blocking">Ad blocking</a><a href="#extensions">Extensions</a><a href="#privacy">Privacy</a></div>
-      <div><h4>Download</h4><a href="../download/Hisn.apk">Android</a><a href="https://github.com/egytop/H-releases/releases/latest/download/Hisn-Setup.exe">Windows</a><a href="#install">How to install</a><a href="https://iegy.net/jisr">Jisr (standalone app)</a></div>
+      <div><h4>Download</h4><a href="../download/Hisn.apk">Android</a><a href="https://apps.microsoft.com/detail/9n3l1r9qh525">Windows (Store)</a><a href="https://github.com/egytop/H-releases/releases/latest/download/Hisn-Setup.exe">Windows (EXE)</a><a href="#install">How to install</a><a href="https://iegy.net/jisr">Jisr (standalone app)</a></div>
       <div><h4>Help</h4><a href="#faq">Questions</a><a href="#compare">Compare</a><a href="../privacy.html">Privacy policy</a></div>
       <div><h4>Language</h4><a href="../" hreflang="ar" lang="ar">العربية</a><a href="./">English</a></div>
     </div>

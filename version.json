@@ -1,9 +1,9 @@
 {
-  "versionCode": 488757,
-  "versionName": "1.23.0",
+  "versionCode": 488786,
+  "versionName": "1.23.1",
   "apkUrl": "https://raw.githubusercontent.com/iegy/H/main/download/Hisn.apk",
-  "size": 12397886,
-  "sha256": "9071223132a40bdd6cd63d8866206dd374b691e247b019c7c9f406ab4e494023",
-  "notesAr": "ترجمة فورية للنص المحدد في أي صفحة (دوس «ترجمة» من قايمة التحديد، مع معاني الكلمة المفردة). كروت المصحف والإذاعة في الصفحة الرئيسية زي «رفيقي» وتقدر تشيلها أو ترجّعها. تقويم بشكل أجمل للموبايل والتابلت. المصحف بقى ٦٠٤ صفحة بإطار وعناوين سور، وصفحتين جنب بعض في الوضع الأفقي بس.",
-  "notesEn": "Instant translation of selected text on any page (tap \"Translate\" in the selection menu, with dictionary meanings for a single word). Mushaf and Quran Radio cards on the start page like Rafiqi, which you can remove or bring back. A more polished calendar for phones and tablets. The Mushaf is now 604 framed pages with sura banners, and two pages side by side only when the screen is wide and held sideways."
+  "size": 12414270,
+  "sha256": "bbc1b25f1ed7651c08a100a3c63967168d4899fd135469b61258a437f43875d2",
+  "notesAr": "إصلاح الترجمة: بتجرّب سيرفر تاني من Google لو الأول ما ردّش، وبتعرّف التطبيق باسمه، ولو فشلت بتعرض سبب الفشل (كود الخطأ) تحت الرسالة.",
+  "notesEn": "Translation fix: it tries Google's second server when the first does not answer, identifies the app by its own name, and when it fails it shows the reason (error code) under the message."
 }

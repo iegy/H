@@ -1,9 +1,9 @@
 {
-  "versionCode": 457585,
-  "versionName": "1.21.2",
+  "versionCode": 488286,
+  "versionName": "1.22.0",
   "apkUrl": "https://raw.githubusercontent.com/iegy/H/main/download/Hisn.apk",
-  "size": 10742412,
-  "sha256": "fe3ffdda141974879ec5f8f3b42e78f0ae77336b984ae909e38f5f28f44f25b6",
-  "notesAr": "على مواقع البث المدفوعة (شاهد ونتفليكس وOSN…) حصن مبقاش بيمنع حاجة ولا بيقفل الكوكيز اللي سيرفر الحماية محتاجها. وصفحة «الاتصال غير آمن» بقت بتظهر بس لو الصفحة نفسها شهادتها مش سليمة، مش لو ملف جانبي من موقع تاني (زي اللي نتفليكس بتجربه) فشل.",
-  "notesEn": "On subscription streaming sites (Shahid, Netflix, OSN…) Hisn no longer blocks anything or the cookies their licence servers need. The \"connection not secure\" page now shows only when the page itself has a bad certificate, not when a resource from another site fails (as one Netflix probes on purpose)."
+  "size": 12355326,
+  "sha256": "36535514eb4943e81270f66c790282eb259d02d96d34d8ca29a74827a1f59a85",
+  "notesAr": "تقويم كامل (هجري وميلادي) بمناسبات إسلامية وإجازات مصر، وأحداث متكررة وتنبيهات حتى والتطبيق مقفول، واشتراك في تقويمات .ics ومزامنة. إذاعة القرآن الكريم من القاهرة بتشتغل جوه حصن من غير تاب، مع مؤقت نوم. ملاحظات وتظليل على الصفحات مع المزامنة، راحة العين، وضع التركيز، بحث في المصحف والإعدادات، وتحسينات مدير التنزيل و«اقرأ لاحقًا».",
+  "notesEn": "A full calendar (Hijri and Gregorian) with Islamic occasions and Egyptian holidays, repeating events, reminders even when the app is closed, .ics subscriptions and sync. Quran Radio from Cairo plays inside Hisn with no tab, with a sleep timer. Page notes and highlights with sync, eye comfort, focus mode, search in the Mushaf and settings, and download manager and Read later upgrades."
 }

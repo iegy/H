@@ -17,15 +17,16 @@
 </head>
 <body>
 <header class="bar"><div class="wrap"><a class="brand" href="./"><img src="../assets/logo.svg" alt="" width="26" height="35"><span>Hisn</span></a><a href="../privacy.html" lang="ar">العربية</a></div></header>
-<main class="legal"><div class="wrap"><h1>HISN Browser — Privacy Policy</h1>
+<main class="legal"><div class="wrap">
+<h1>HISN Browser — Privacy Policy</h1>
 <p>Designed &amp; Developed by Mohammed Hussein | iegy.net</p>
 <p>© 2026 Mohammed Hussein. All rights reserved.</p>
+<p>Last updated: December 16, 2026</p>
 <h2>Summary</h2>
-<p>HISN is a local-first browser. It has no accounts, no analytics or advertising SDKs, and no server operated by the developer. The only statistic is an optional anonymous daily count (see below). Your browsing data stays on your device.</p>
+<p>HISN is a local-first browser. It has no accounts, no analytics or advertising SDKs, and no server operated by the developer, and it sends no usage statistics of any kind. Your browsing data stays on your device.</p>
 <h2>What HISN stores on your device</h2>
 <ul>
 <li>Browsing history (page title, address and visit time) from regular tabs only. You can delete single entries or clear a time range at any time.</li>
-<li>Passwords you choose to save, encrypted with a key in the Android Keystore that opens only with your fingerprint or screen lock. They are never uploaded or synced, and are never saved in private windows.</li>
 <li>Bookmarks, bookmark folders and start-page shortcuts that you create.</li>
 <li>Settings (theme, language, search engine, blocking options, allowlist).</li>
 <li>A list of your downloads. The downloaded files themselves are saved in your device&#x27;s Downloads folder by Android&#x27;s download manager.</li>
@@ -41,55 +42,45 @@
 <h2>Network requests made by HISN itself</h2>
 <ul>
 <li>The websites you open, and the search engine you choose (Google, Bing or DuckDuckGo) when you search, receive the requests that any browser would send. Their own privacy policies apply to that traffic.</li>
-<li>Filter-list updates: about once a week (and when you tap &quot;Update filter lists now&quot;) HISN downloads a public ad-blocking host list from raw.githubusercontent.com (the StevenBlack/hosts project). GitHub can see the request, like any download. You can turn automatic updates off in Settings.</li>
-<li>Update check (only in the version downloaded from the Hisn website; the Google Play version is updated by Play): about once a day (you can turn it off in Settings) HISN reads a small file, version.json, from raw.githubusercontent.com (Hisn&#x27;s site on GitHub) to learn the latest version number. No identifier is sent, and the update is only downloaded if you tap &quot;Download update&quot;.</li>
-<li>Website blocker lists: downloaded from raw.githubusercontent.com (The Block List Project) only when you switch a category on or update it.</li>
-<li>The built-in start page loads no remote fonts, scripts or images.</li>
-<li>Jisr (file sharing): files go straight from one device to the other over Wi-Fi, encrypted (ECDH key exchange, AES-256-GCM). Nothing passes through the internet or any server. Received files are saved in Downloads/Hisn Jisr. To create or join the private Wi-Fi, Android asks for the &quot;Nearby devices&quot; permission (on Android 12 and older, the location permission); Hisn never reads your location.</li>
-<li>Jisr for any device: when you open it, Hisn runs a small page on your phone that the other device reaches over the local network only, protected by a new random key in the address and code each time. This mode uses local HTTP, so it is protected by the password of Hisn&#39;s private Wi-Fi when you use that; on a shared network, use it only on one you trust. It stops as soon as you tap “Close”. The shared clipboard reads your phone&#39;s clipboard only when you tap “Share my clipboard”.</li>
-<li>Backup to Google Drive (optional, off until you turn it on): Hisn encrypts your backup on your phone with AES-256-GCM under a key that only your chosen passphrase or your recovery key opens, then uploads it to the app&#39;s private folder in your own Google Drive (appDataFolder). Hisn asks for access to that folder only, so it cannot see any other file in your account, and it sends the backup nowhere else. Google stores an encrypted file it cannot read, and Hisn has no server. You can turn backups off and delete the stored copies in Settings at any time, or remove Hisn&#39;s access in your Google account settings.</li>
+<li>Search suggestions (off by default): if you turn them on in Settings, what you type in the address bar is sent to your chosen search engine to show its suggestions. Never in private windows.</li>
+<li>Passwords: saved passwords stay on your device only, encrypted with a key kept in the Android Keystore that opens only with your fingerprint or screen lock. They are never uploaded or synced, and are never saved in private windows.</li>
 <li>Sync (off unless you set it up): bookmarks, history of the last 90 days, shortcuts, open-tab addresses and, if you choose, passwords are written to a file you pick (for example in your Google Drive), encrypted on your device with AES-256 using your passphrase. There is no Hisn server; whoever stores the file cannot read it.</li>
+<li>Backup to Google Drive (off unless you turn it on): HISN backs up your Hisn data (bookmarks, history, settings, notes and the rest, and your saved passwords when the vault is open) to your own Google Drive, encrypted on your device with AES-256-GCM using your passphrase; a recovery key is shown to you once. HISN uses only its own hidden app folder in your Drive (the drive.appdata permission) and cannot see your other files. Google stores a file it cannot read; there is no Hisn server. You choose the Google account through Android&#x27;s own sign-in. You can stop backups and delete them from Drive in Settings.</li>
+<li>Jisr (file sharing): files go straight from one device to the other over Wi-Fi, encrypted (ECDH key exchange, AES-256-GCM). Nothing passes through the internet or any server. Received files are saved in Downloads/Hisn Jisr. To create or join the private Wi-Fi, Android asks for the &quot;Nearby devices&quot; permission (on Android 12 and older, the location permission); Hisn never reads your location.</li>
+<li>Calendar: your events stay on your device. If you set up sync, they are written to the same encrypted sync file. A calendar subscription downloads the .ics address you typed (over https) when you open the calendar and about every six hours; the server sees that request like any download (your IP address and the app&#x27;s standard network signature), and no cookie or account identifier is sent. Each browsing profile has its own calendar, and reminders ring for the profile in use. Reminders are shown by Android&#x27;s alarm and notification services; the Android permission to start them again after a restart is only used for that.</li>
+<li>Quran Radio: plays the station&#x27;s own live page (maspero.eg and its player) inside Hisn without showing it; ads and trackers on it are blocked like on any page. Nothing is sent to anyone else.</li>
+<li>Translation: when you select text on a page and tap &quot;Translate&quot;, the selected text (up to 1,500 characters) is sent over https to Google Translate to get the translation; nothing is sent before you tap, nothing else from the page is sent, and no cookie or account identifier is attached. You can turn the menu item off in Settings.</li>
+<li>Page watch: when you ask HISN to watch part of a page (a price, a result), it opens that page in the background at the interval you choose, with your sign-ins for that site, to read the watched part. The site sees these visits like your own visits. Nothing is sent anywhere else.</li>
+<li>Extensions (user scripts): scripts you add run only on the sites they name. Built-in scripts are off until you switch them on; &quot;YouTube dislikes&quot; sends the video&#x27;s id to returnyoutubedislikeapi.com to show the count.</li>
 <li>Site icons: the small icon of each site you open in regular tabs is kept on your device and deleted when you clear website data.</li>
-<li>Anonymous usage count (can be turned off in Settings → Updates &amp; about): once a day HISN makes one request to GoatCounter (hisn.goatcounter.com) that says only that a device on a given Hisn version was used. It carries no identifier, no pages, no searches and no personal data. GoatCounter does not store IP addresses; it uses them only briefly, hashed, to count each device once per day.</li>
+<li>Read aloud: the page text is handed to the text-to-speech engine installed on your device (such as Google or Samsung); its own privacy policy applies.</li>
+<li>Filter-list updates: about once a week (and when you tap &quot;Update filter lists now&quot;) HISN downloads public ad-blocking lists: a host list from raw.githubusercontent.com (the StevenBlack/hosts project), EasyList and EasyPrivacy from easylist.to, and a cookie-notice list from secure.fanboy.co.nz. Those sites can see the request, like any download. You can turn automatic updates off in Settings.</li>
+<li>Update check (only in the version downloaded from the Hisn website; the Google Play version is updated by Play): about once a day (you can turn it off in Settings) HISN reads a small file, version.json, from raw.githubusercontent.com (Hisn&#x27;s site on GitHub) to learn the latest version number. No identifier is sent, and the update is only downloaded if you tap &quot;Download update&quot;.</li>
+<li>Website blocker lists: downloaded from raw.githubusercontent.com (The Block List Project) and, for the adult category, nsfw.oisd.nl, only when you switch a category on or update it.</li>
 <li>Problem reports and ideas: &quot;Report a problem&quot; and &quot;Suggest an idea&quot; open your e-mail app with a message to info@iegy.net containing the Hisn and Android versions and the device model. Nothing is sent until you press Send.</li>
 <li>Crash reports: if HISN closes unexpectedly, the technical details (version, device model and the error) are kept on your device. At the next start HISN asks whether to e-mail them; if you decline they are deleted. Nothing is sent automatically.</li>
+<li>The built-in start page loads no remote fonts, scripts or images.</li>
 </ul>
 <h2>Permissions</h2>
 <ul>
 <li>Internet and network state: to load pages.</li>
 <li>Camera and microphone: only used if a website asks, and only after you tap Allow in a prompt shown by HISN and grant the Android permission. Nothing is granted silently, and permission is asked again on each request.</li>
 <li>Storage (Android 9 only): to save downloads to the Downloads folder.</li>
+<li>Nearby devices (Android 13 and newer) and location (Android 12 and older): asked only by Jisr, because Android needs them to create or join a local Wi-Fi network. HISN never reads your location, and websites cannot use your location through HISN.</li>
+<li>Notifications, alarms and starting after a restart: for downloads, calendar reminders, the Pomodoro timer and page-watch alerts. In the Google Play version, alarms ring at the exact minute only if you allow &quot;Alarms &amp; reminders&quot; in Android&#x27;s settings; otherwise they may ring a little late.</li>
+<li>Running in the background (foreground services): keeps downloads, Jisr transfers and background audio going while you use other apps, with a notification shown.</li>
 </ul>
-<p>Location is not requested; websites cannot use your location through HISN.</p>
 <h2>Private browsing</h2>
 <p>Private windows run in a separate process with a separate web-data folder. They never write pages to history, never save tabs, and erase cookies, site storage and cache when the private session is closed. Leftovers from a session that ended abnormally are removed the next time a private window starts.</p>
 <p>Private browsing does NOT make you anonymous. Websites, network administrators and your internet provider can still see your activity. Files you download stay on your device, and Android&#x27;s download list may show them.</p>
 <h2>Ad and tracker blocking</h2>
-<p>Blocking works by matching the domain of each page resource against a local list, on your device. HISN does not inspect encrypted traffic and does not install any certificate. It cannot hide page elements (cosmetic filtering) and cannot block ads served from the same domain as the content. Blocking can be turned off globally or per site.</p>
+<p>Blocking works on your device, by matching each page resource against the lists above, and it can hide ad boxes using EasyList&#x27;s element-hiding rules. HISN does not inspect encrypted traffic and does not install any certificate. Some ads served from the same site as the content may still show. Blocking can be turned off globally or per site.</p>
 <h2>Security</h2>
 <p>HISN keeps TLS certificate validation on, never bypasses certificate errors, uses Safe Browsing where Android System WebView supports it, blocks mixed content, does not allow web pages to read local files, and exposes no JavaScript interface to websites. The only page-to-app channel is a one-way message used by the password manager, accepted only from the top page of an https site, and only when you sign in.</p>
 <h2>Backups</h2>
-<p>HISN&#x27;s data is excluded from Android cloud backup and device-to-device transfer.</p>
-<h2 id="windows">Hisn for Windows</h2>
-<p>The Windows edition (from the Hisn website or the Microsoft Store) follows the same principles: no accounts, no analytics, no developer server, and the Windows edition doesn't send even the anonymous daily count. The differences:</p>
-<ul>
-<li><b>Where data lives:</b> Hisn's folder in AppData on your PC (history, bookmarks, settings, open tabs, downloads, notes). Saved passwords are encrypted with Windows data protection (DPAPI) for your Windows account, and the notes file is encrypted the same way.</li>
-<li><b>Updates:</b> the website edition reads a small file from GitHub (egytop/H-releases) to learn the latest version, downloads the update from there, and checks its signature before installing. The Store edition is updated by the Microsoft Store.</li>
-<li><b>Block lists:</b> the ad blocker (Ghostery adblocker) downloads its public lists from that project's servers; the site blocker downloads public lists from GitHub when you turn a category on.</li>
-<li><b>Secure DNS:</b> site names are resolved over encrypted DNS (Google or Cloudflare) when the setting is on; you can change it.</li>
-<li><b>Search suggestions:</b> when on, what you type in the address bar is sent to your chosen search engine for suggestions, as in any browser. You can turn them off.</li>
-<li><b>Translation:</b> text you select and choose to translate is sent to Google Translate.</li>
-<li><b>Haris:</b> understands your requests on your PC. For general questions it opens Google AI in a visible tab; nothing is sent in the background.</li>
-<li><b>Leaked-password check:</b> when you ask for it, only the first 5 characters of the password's SHA-1 hash are sent to Have I Been Pwned (with padding); the password never leaves your PC.</li>
-<li><b>Extensions:</b> Chrome extensions are downloaded from the Chrome Web Store (Google) when you choose to install them, and Hisn checks their signature. Scripts are downloaded from the link you choose.</li>
-<li><b>Protected video:</b> the Widevine component is downloaded from Google for sites that need it.</li>
-<li><b>Google Drive backup and sync:</b> exactly as on Android: encrypted on your PC with your passphrase, in the app's own folder only.</li>
-<li><b>Camera, microphone, notifications and location:</b> never given to a site unless you allow it in Hisn's prompt; you can change it in Site settings.</li>
-<li><b>Quran Radio:</b> only when you press play, Hisn opens the National Media Authority’s official live page (maspero.eg) in a hidden page, and its player (Dailymotion) streams the sound, just as if you opened the page yourself. Turning it off closes the page.</li>
-<li><b>Torrents (site edition):</b> only when you add a torrent yourself, Hisn connects to the BitTorrent network (people who have the same file, and the DHT), so they see your IP address as with any torrent program. Hisn doesn’t open ports on your router (UPnP) or announce torrents on your local network, and stops sharing as soon as a file is done unless you change that. The booby-trap check looks at file names on your PC and sends nothing anywhere. Playing a video while it downloads goes through a small server on your PC only (127.0.0.1) behind a random key.</li>
-<li><b>Problems log:</b> errors are written to a file on your PC only, and go nowhere unless you send it yourself.</li>
-<li><b>Sites with certificate problems:</b> if you choose to go on at your own risk, that exception is for that site only and lasts until Hisn closes, and Hisn won't save or fill passwords there.</li>
-</ul>
+<p>Android&#x27;s own cloud backup and device-to-device transfer are turned off for HISN. The only backup is the optional encrypted Google Drive backup described above.</p>
+<h2>Deleting your data</h2>
+<p>Everything HISN keeps is on your device: clear the app&#x27;s storage in Android&#x27;s settings, or uninstall HISN, to delete it all. To delete the Drive backup, stop backups in Settings and choose to delete them, or remove HISN&#x27;s data from Google Drive (Settings → Manage apps). The sync file is wherever you saved it, and you can delete it there.</p>
 <h2>Changes</h2>
 <p>If this policy changes, the new version will ship with the app and the version number will change.</p>
 <h2>This website</h2>

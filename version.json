@@ -1,9 +1,9 @@
 {
-  "versionCode": 488786,
-  "versionName": "1.23.1",
+  "versionCode": 509558,
+  "versionName": "1.24.0",
   "apkUrl": "https://raw.githubusercontent.com/iegy/H/main/download/Hisn.apk",
-  "size": 12414270,
-  "sha256": "bbc1b25f1ed7651c08a100a3c63967168d4899fd135469b61258a437f43875d2",
-  "notesAr": "إصلاح الترجمة: بتجرّب سيرفر تاني من Google لو الأول ما ردّش، وبتعرّف التطبيق باسمه، ولو فشلت بتعرض سبب الفشل (كود الخطأ) تحت الرسالة.",
-  "notesEn": "Translation fix: it tries Google's second server when the first does not answer, identifies the app by its own name, and when it fails it shows the reason (error code) under the message."
+  "size": 12420495,
+  "sha256": "10be362e7e3de49754de5b9f481117c3810ec7da6885b32a838aad6b1fadaccc",
+  "notesAr": "هوياتك بقت بتتزامن بين الموبايل والتابلت والكمبيوتر، وكل هوية بياناتها في ملف لوحدها، مع حذف من الجهاز ده بس أو من كل الأجهزة. ملفات HTML بقت بتفتح بدل ما تطلع بيضا، والطباعة وحفظ PDF شغالين مع العربي، واختصارات الرئيسية بتتزامن مع ويندوز في الاتجاهين.",
+  "notesEn": "Identities now sync between your phone, tablet and PC, each in a file of its own, with delete on this device only or on all devices. HTML files open instead of showing white, printing and Save as PDF work with Arabic, and start-page shortcuts sync with Windows both ways."
 }

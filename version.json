@@ -1,9 +1,9 @@
 {
-  "versionCode": 509558,
-  "versionName": "1.24.0",
+  "versionCode": 514275,
+  "versionName": "1.25.0",
   "apkUrl": "https://raw.githubusercontent.com/iegy/H/main/download/Hisn.apk",
-  "size": 12420495,
-  "sha256": "10be362e7e3de49754de5b9f481117c3810ec7da6885b32a838aad6b1fadaccc",
-  "notesAr": "هوياتك بقت بتتزامن بين الموبايل والتابلت والكمبيوتر، وكل هوية بياناتها في ملف لوحدها، مع حذف من الجهاز ده بس أو من كل الأجهزة. ملفات HTML بقت بتفتح بدل ما تطلع بيضا، والطباعة وحفظ PDF شغالين مع العربي، واختصارات الرئيسية بتتزامن مع ويندوز في الاتجاهين.",
-  "notesEn": "Identities now sync between your phone, tablet and PC, each in a file of its own, with delete on this device only or on all devices. HTML files open instead of showing white, printing and Save as PDF work with Arabic, and start-page shortcuts sync with Windows both ways."
+  "size": 12441407,
+  "sha256": "27be5da8a76117121e5a79cafce36189adf5529c7831d9863528a9cf451275b5",
+  "notesAr": "لو قفل شاشة الموبايل اتشال، كلمات السر بترجع من النسخة الاحتياطية أو المزامنة، وحصن بيوضّح اللي محتاج يتكتب تاني. وحماية أقوى للإضافات ومشغّل الفيديو ومشاركة الملفات وملف التحديث نفسه، وتشفير أقوى للنسخ الاحتياطي والمزامنة الجديدة، وإصلاحات في الثبات.",
+  "notesEn": "If the phone's screen lock was removed, saved passwords come back from your backup or sync, and Hisn shows which ones need typing again. Stronger protection for extensions, the video player, file sharing and the update file itself, stronger encryption for new backups and sync, and stability fixes."
 }

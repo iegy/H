@@ -1,9 +1,9 @@
 {
-  "versionCode": 514275,
-  "versionName": "1.25.0",
+  "versionCode": 515624,
+  "versionName": "1.25.1",
   "apkUrl": "https://raw.githubusercontent.com/iegy/H/main/download/Hisn.apk",
-  "size": 12441407,
-  "sha256": "27be5da8a76117121e5a79cafce36189adf5529c7831d9863528a9cf451275b5",
-  "notesAr": "لو قفل شاشة الموبايل اتشال، كلمات السر بترجع من النسخة الاحتياطية أو المزامنة، وحصن بيوضّح اللي محتاج يتكتب تاني. وحماية أقوى للإضافات ومشغّل الفيديو ومشاركة الملفات وملف التحديث نفسه، وتشفير أقوى للنسخ الاحتياطي والمزامنة الجديدة، وإصلاحات في الثبات.",
-  "notesEn": "If the phone's screen lock was removed, saved passwords come back from your backup or sync, and Hisn shows which ones need typing again. Stronger protection for extensions, the video player, file sharing and the update file itself, stronger encryption for new backups and sync, and stability fixes."
+  "size": 12533723,
+  "sha256": "511e487d630f3affadac37a1267b6e354b8e870097bf521c768a4013079a13be",
+  "notesAr": "كل موقع بياخد أيقونته الصح في المفضلة والتبويبات والسجل، والصفحات اللي ليها لوجو خاص بيها بيظهر لها. وأيقونات المواقع في الاقتراحات، ولوجوهات محركات البحث الأصلية فوق الكيبورد. الأيقونات القديمة بتتمسح مرة واحدة وترجع لما تفتح كل موقع.",
+  "notesEn": "Every site now gets its own icon in shortcuts, tabs and history, and pages with a logo of their own show it. Site icons appear in the suggestions, and the search engines above the keyboard show their real logos. Old icons are cleared once and come back as you open each site."
 }

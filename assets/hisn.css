@@ -175,3 +175,5 @@ html:not(.js) .search,html:not(.js) .cats,html:not(.js) .topics{display:none}
  .shot figcaption{grid-template-columns:1fr;gap:14px;padding:0;margin-top:22px;text-align:center}
  #never{padding-top:8px}#never li{font-size:1.05rem}
 }
+/* A store page that isn't open yet: says so, and isn't a link */
+.btn.soon,.btn.soon:hover{background:#e3efe7;color:var(--ink);transform:none;box-shadow:none;cursor:default}
